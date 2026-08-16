@@ -1,1 +1,7 @@
-requests>=2.31
+# Installed into the pinned .venv by run.sh (via uv, Python 3.12).
+# Transcription runs on the GPU through CTranslate2; the nvidia-* wheels ship
+# the cuBLAS / cuDNN runtime that faster-whisper dlopen()s at inference time.
+faster-whisper==1.2.0
+nvidia-cublas-cu12
+nvidia-cudnn-cu12==9.*
+requests
